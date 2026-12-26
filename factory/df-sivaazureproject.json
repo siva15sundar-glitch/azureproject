@@ -1,0 +1,16 @@
+{
+	"name": "df-sivaazureproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "69983bc2-bf76-4142-a706-49393e02441e",
+		"tenantId": "6e20c1c6-2f01-46c7-a08e-85cde6f31699"
+	}
+}
